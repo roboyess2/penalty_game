@@ -1,0 +1,4 @@
+Place your downloaded 3D football model in this folder and name it exactly:
+football.glb
+
+The app loads it from /models/football.glb.

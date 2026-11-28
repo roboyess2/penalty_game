@@ -1,0 +1,8 @@
+Football Gate 3D model
+Author: Neo_minigan
+Source: https://sketchfab.com/3d-models/football-gate-48ddabcf5d57425fb9f34061460fa5b6
+License: Creative Commons Attribution 4.0 (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The original model is used in the game. The net mesh is subdivided at runtime
+and its rear panel is animated procedurally when the ball scores.
